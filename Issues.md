@@ -4,7 +4,7 @@ Has anyone else has success installing on Catalina as now the public beta is out
 
 When installing this comes out:
 
-FC5K:~ NAME$ sudo npm install -g github:pradeepmouli/homebridge-isy-js
+Computer:~ NAME$ sudo npm install -g github:pradeepmouli/homebridge-isy-js
 npm ERR! Error while executing:
 npm ERR! /usr/bin/git ls-remote -h -t ssh://git@github.com/pradeepmouli/homebridge-isy-js.git
 npm ERR! 
